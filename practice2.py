@@ -23,7 +23,7 @@ str3 = "I AM LEARNING PYTHON"
 print(str3.lower())
 
 #Capitalize the first letter.
-str4 = "i am oishee"
+str4 = "i am oishee."
 print(str4.capitalize())
 
 #Replace spaces with hyphens.
